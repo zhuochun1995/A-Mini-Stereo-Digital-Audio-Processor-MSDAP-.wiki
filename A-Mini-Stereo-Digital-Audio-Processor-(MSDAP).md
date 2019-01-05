@@ -16,8 +16,18 @@ Features:
 * Automatically sleeping mode when 800 all-zero input signals detected
 
 Connection Diagram:
- ![](![image](https://user-images.githubusercontent.com/22983327/50728347-1228ee80-10dd-11e9-9885-b85f6f2641f4.png))
 
+![](https://user-images.githubusercontent.com/22983327/50728347-1228ee80-10dd-11e9-9885-b85f6f2641f4.png)
+
+
+Finite State Machine
+The finite state machine flow chart of MSDAP is shown below:
+
+![](https://user-images.githubusercontent.com/22983327/50728374-721f9500-10dd-11e9-9d45-8b3683ecc9a8.png)
+
+The Structure of the Whole MSDAP System
+
+![](https://user-images.githubusercontent.com/22983327/50728382-99766200-10dd-11e9-979e-e6ac7ed5b8c0.png)
 
 The paper demonstrating the digital chip can be found on https://www.utdallas.edu/~zhoud/EE6306/MSDAP%20paper.pdf
 
