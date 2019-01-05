@@ -16,7 +16,8 @@ Features:
 * Automatically sleeping mode when 800 all-zero input signals detected
 
 Connection Diagram:
- 
+ ![](![image](https://user-images.githubusercontent.com/22983327/50728347-1228ee80-10dd-11e9-9885-b85f6f2641f4.png))
+
 
 The paper demonstrating the digital chip can be found on https://www.utdallas.edu/~zhoud/EE6306/MSDAP%20paper.pdf
 
